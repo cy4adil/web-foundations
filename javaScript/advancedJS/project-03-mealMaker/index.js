@@ -50,6 +50,3 @@ menu.meal = randomMeal;
 menu.price = randomPrice;
 
 console.log(menu.todaysSpecial);
-
-
-
